@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.31,0:00:14.81,Default,,0,0,0,,{\an8}名古屋
+Dialogue: 0,0:01:52.23,0:01:57.11,Default,,0,0,0,,ぼくのデーモン
+Dialogue: 0,0:08:32.23,0:08:34.61,Default,,0,0,0,,{\an8}新名古屋
+Dialogue: 0,0:08:41.65,0:08:44.57,Default,,0,0,0,,{\an8}デーモン使いギルド\N新名古屋支部

@@ -1,0 +1,192 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:58.65,0:02:00.53,Default,,0,0,0,,Anna!
+Dialogue: 0,0:02:00.60,0:02:01.64,Default,,0,0,0,,Kuha mo ba, Anna?
+Dialogue: 0,0:02:02.15,0:02:04.36,Default,,0,0,0,,Ang unang malaglag sa riles ay talo.
+Dialogue: 0,0:02:04.44,0:02:06.40,Default,,0,0,0,,Maraming multo sa ibaba…
+Dialogue: 0,0:02:07.06,0:02:09.69,Default,,0,0,0,,- Anna.\N- Anna!
+Dialogue: 0,0:02:09.77,0:02:11.56,Default,,0,0,0,,- Sobrang cute mo!\N- Kakaiba 'to.
+Dialogue: 0,0:02:11.65,0:02:14.44,Default,,0,0,0,,Walang collar si Anna,\Nkaya bakit di siya tumatakas?
+Dialogue: 0,0:02:16.60,0:02:18.64,Default,,0,0,0,,- Dahil mag-best friend kami!\N- Anna!
+Dialogue: 0,0:02:19.81,0:02:24.56,Default,,0,0,0,,Di din kailangan ng collar ni Igisu.\NGusto mo, alisin ko ang collar mo, Igisu?
+Dialogue: 0,0:02:24.65,0:02:26.28,Default,,0,0,0,,Ha? Teka!
+Dialogue: 0,0:02:26.35,0:02:27.52,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:02:29.94,0:02:31.77,Default,,0,0,0,,- Gusto mo ang collar mo?\N- Igigi.
+Dialogue: 0,0:02:32.48,0:02:34.48,Default,,0,0,0,,Ayos lang din siguro 'yon!
+Dialogue: 0,0:02:37.77,0:02:38.77,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:02:44.94,0:02:46.57,Default,,0,0,0,,Ano 'yong bagay na 'yon?
+Dialogue: 0,0:02:49.27,0:02:50.27,Default,,0,0,0,,Usok?
+Dialogue: 0,0:03:11.35,0:03:13.06,Default,,0,0,0,,Ayos ka lang, Momoka?
+Dialogue: 0,0:03:15.90,0:03:17.07,Default,,0,0,0,,'Yong paa ko…
+Dialogue: 0,0:03:24.52,0:03:25.56,Default,,0,0,0,,Kalma lang.
+Dialogue: 0,0:03:27.90,0:03:28.98,Default,,0,0,0,,Ayos lang ba kayo?
+Dialogue: 0,0:03:29.69,0:03:31.48,Default,,0,0,0,,Hindi, tulungan n'yo kami!
+Dialogue: 0,0:03:37.94,0:03:39.02,Default,,0,0,0,,Sino'ng nandiyan?
+Dialogue: 0,0:03:40.40,0:03:41.36,Default,,0,0,0,,Daemon!
+Dialogue: 0,0:03:42.06,0:03:44.94,Default,,0,0,0,,Tulungan n'yo kami. Naipit ang anak ko!
+Dialogue: 0,0:03:48.65,0:03:49.90,Default,,0,0,0,,Bakit kayo nag-crash?
+Dialogue: 0,0:03:51.69,0:03:53.94,Default,,0,0,0,,May balloon-type daemons\Nang sumalubong sa 'min.
+Dialogue: 0,0:03:54.44,0:03:58.02,Default,,0,0,0,,Huli na nang mapansin niya,\Nkaya tumama kami sa kanila.
+Dialogue: 0,0:04:02.60,0:04:04.48,Default,,0,0,0,,Kento, kaya mo bang alisin 'to?
+Dialogue: 0,0:04:04.56,0:04:06.02,Default,,0,0,0,,Ewan ko.
+Dialogue: 0,0:04:06.10,0:04:07.18,Default,,0,0,0,,Subukan mo, Anna.
+Dialogue: 0,0:04:07.27,0:04:08.60,Default,,0,0,0,,Anna!
+Dialogue: 0,0:04:10.98,0:04:11.98,Default,,0,0,0,,Nagawa niya!
+Dialogue: 0,0:05:11.90,0:05:14.57,Default,,0,0,0,,Wow! Parang 'yong pelikulang Godzilla!
+Dialogue: 0,0:05:23.15,0:05:26.03,Default,,0,0,0,,Isa 'yang mutant spider daemon.
+Dialogue: 0,0:05:27.10,0:05:28.27,Default,,0,0,0,,Nabalitaan ko 'yan.
+Dialogue: 0,0:05:28.77,0:05:31.77,Default,,0,0,0,,Kilala daw 'yan sa pangalang Spider O.
+Dialogue: 0,0:06:11.48,0:06:12.48,Default,,0,0,0,,Papa!
+Dialogue: 0,0:06:12.56,0:06:14.31,Default,,0,0,0,,- Igisu!\N- Papa!
+Dialogue: 0,0:06:15.23,0:06:16.23,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:06:25.06,0:06:26.52,Default,,0,0,0,,- Papa!\N- Wag kang mag-alala.
+Dialogue: 0,0:06:26.60,0:06:28.18,Default,,0,0,0,,Iniligtas siya ni Igisu.
+Dialogue: 0,0:06:50.23,0:06:51.23,Default,,0,0,0,,Momoka.
+Dialogue: 0,0:07:23.48,0:07:26.02,Default,,0,0,0,,Tikman mo 'to. Masarap 'to.
+Dialogue: 0,0:07:26.10,0:07:28.93,Default,,0,0,0,,Nabili ko 'to\Nsa huling bayang napuntahan namin.
+Dialogue: 0,0:07:29.02,0:07:31.48,Default,,0,0,0,,Ako si Kento Tachibana.\NAno'ng pangalan mo?
+Dialogue: 0,0:07:31.98,0:07:35.15,Default,,0,0,0,,Momoka Amamiya. Sa 'yo na 'yan!
+Dialogue: 0,0:07:35.73,0:07:38.44,Default,,0,0,0,,Ilayo mo sa 'kin ang daemon na 'yan!
+Dialogue: 0,0:07:39.85,0:07:41.77,Default,,0,0,0,,Bakit naman?
+Dialogue: 0,0:07:42.56,0:07:45.14,Default,,0,0,0,,Ayoko sa mga daemon! Kaaway ko sila.
+Dialogue: 0,0:07:46.27,0:07:47.98,Default,,0,0,0,,Kung 'yan ang gusto mo.
+Dialogue: 0,0:07:48.69,0:07:53.69,Default,,0,0,0,,Grabe ang laki ng daemon na 'to.\NDi ako makapaniwala.
+Dialogue: 0,0:07:54.23,0:07:57.61,Default,,0,0,0,,Ang sabi ni papa, kaikaiba daw\Nang Spider O na daemon.
+Dialogue: 0,0:07:58.10,0:08:01.77,Default,,0,0,0,,Lumalaki daw sila ng ganyan\Ndahil sa pagkain sa ibang daemons.
+Dialogue: 0,0:08:02.27,0:08:06.23,Default,,0,0,0,,Pag may gusto daw sila,\Nkinukuha nila 'yon at itinatago.
+Dialogue: 0,0:08:06.98,0:08:09.48,Default,,0,0,0,,Matapos wasakin ng Spider O ang Nagoya,
+Dialogue: 0,0:08:09.56,0:08:14.48,Default,,0,0,0,,iniligay niya ang kastilyo ng bayan\Nsa katawan niya kasi nagustuhan niya 'to.
+Dialogue: 0,0:08:24.19,0:08:26.02,Default,,0,0,0,,Ang daming tao dito.
+Dialogue: 0,0:08:27.69,0:08:32.19,Default,,0,0,0,,{\an8}Nabalitaan kong dito na tumira\Nang mga taga-Nagoya matapos silang ilikas.
+Dialogue: 0,0:08:44.69,0:08:48.69,Default,,0,0,0,,{\an8}Kinuha ng Spider O\Nang anak niya at kaibigan ko.
+Dialogue: 0,0:08:49.60,0:08:50.73,Default,,0,0,0,,Talaga?
+Dialogue: 0,0:08:50.81,0:08:54.06,Default,,0,0,0,,Magre-recruit kami\Nng daemon users para i-rescue sila.
+Dialogue: 0,0:08:54.15,0:08:56.90,Default,,0,0,0,,Please. Magbabayad ako kahit magkano!
+Dialogue: 0,0:09:04.31,0:09:07.56,Default,,0,0,0,,Kumain ka para bumalik ang lakas mo.
+Dialogue: 0,0:09:15.56,0:09:18.06,Default,,0,0,0,,{\an8}S TIER - DANGEROUS REQUEST\NURGENT MISSION
+Dialogue: 0,0:09:18.15,0:09:20.23,Default,,0,0,0,,Ang laki ng alok mong reward.
+Dialogue: 0,0:09:20.31,0:09:23.19,Default,,0,0,0,,Hindi sa pakikialam,\Npero ano'ng trabaho mo?
+Dialogue: 0,0:09:23.27,0:09:24.52,Default,,0,0,0,,Doktor ako.
+Dialogue: 0,0:09:25.15,0:09:29.78,Default,,0,0,0,,Pabalik na kami galing sa Toyota City,\Nkung saan kinailangan kong mag-opera.
+Dialogue: 0,0:09:30.40,0:09:32.78,Default,,0,0,0,,Di ko akalaing mangyayari 'to.
+Dialogue: 0,0:10:12.40,0:10:14.57,Default,,0,0,0,,Ang laki ng mga sapot.
+Dialogue: 0,0:10:14.65,0:10:16.90,Default,,0,0,0,,'Yan ang mga koleksyon niya.
+Dialogue: 0,0:10:19.19,0:10:21.11,Default,,0,0,0,,- Lumayo ka sa 'kin!\N- Anna.
+Dialogue: 0,0:10:21.69,0:10:22.52,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:23.15,0:10:25.48,Default,,0,0,0,,Bakit wala siyang collar?
+Dialogue: 0,0:10:25.56,0:10:26.69,Default,,0,0,0,,Delikado!
+Dialogue: 0,0:10:26.77,0:10:29.35,Default,,0,0,0,,Wag kang mag-alala. Mabait si Anna.
+Dialogue: 0,0:10:30.15,0:10:33.86,Default,,0,0,0,,Galit ako sa daemons!\NBalang-araw, papatayin ko silang lahat!
+Dialogue: 0,0:10:35.69,0:10:37.86,Default,,0,0,0,,Ano'ng dahilan para sabihin 'yon?
+Dialogue: 0,0:10:37.94,0:10:40.77,Default,,0,0,0,,Dahil daemon
+Dialogue: 0,0:10:40.85,0:10:42.27,Default,,0,0,0,,ang pumatay sa mama ko!
+Dialogue: 0,0:10:42.85,0:10:43.73,Default,,0,0,0,,Ano?
+Dialogue: 0,0:10:59.06,0:11:00.44,Default,,0,0,0,,Hindi ka makatulog?
+Dialogue: 0,0:11:01.15,0:11:01.98,Default,,0,0,0,,Oo.
+Dialogue: 0,0:11:02.85,0:11:06.06,Default,,0,0,0,,May na-receive akong message\Nmula sa Daemon User Association.
+Dialogue: 0,0:11:06.56,0:11:09.77,Default,,0,0,0,,May mga nag-apply\Nno'ng makita ang request mo.
+Dialogue: 0,0:11:11.85,0:11:14.64,Default,,0,0,0,,Maraming salamat sa lahat.
+Dialogue: 0,0:11:15.69,0:11:18.61,Default,,0,0,0,,Okay lang.\NKailangan ko ding iligtas si Kento.
+Dialogue: 0,0:11:19.60,0:11:21.39,Default,,0,0,0,,Napahamak siya dahil sa 'kin.
+Dialogue: 0,0:11:22.90,0:11:25.28,Default,,0,0,0,,'Yong peklat sa mukha ng batang 'yon
+Dialogue: 0,0:11:25.77,0:11:28.56,Default,,0,0,0,,ay galing sa daemonium particle.
+Dialogue: 0,0:11:29.77,0:11:30.94,Default,,0,0,0,,Ano?
+Dialogue: 0,0:11:31.02,0:11:32.15,Default,,0,0,0,,Sigurado ako.
+Dialogue: 0,0:11:32.90,0:11:35.69,Default,,0,0,0,,May gano'n din sa balat ng asawa ko dati.
+Dialogue: 0,0:11:38.27,0:11:41.19,Default,,0,0,0,,{\i1}Kumalat sa buong mundo{\i0}\N{\i1}ang daemonium particles,{\i0}
+Dialogue: 0,0:11:41.77,0:11:45.15,Default,,0,0,0,,{\i1}at minsan, nananatili sila{\i0}\N{\i1}sa loob ng katawan ng tao.{\i0}
+Dialogue: 0,0:11:46.02,0:11:50.48,Default,,0,0,0,,{\an8}{\i1}Kapag nangyari 'yon, nako-contaminate{\i0}\N{\i1}ang paligid no'n at nagkakamarka.{\i0}
+Dialogue: 0,0:11:51.52,0:11:54.94,Default,,0,0,0,,{\i1}Sa kaso ng asawa ko,{\i0}\N{\i1}dumikit ang particle sa cardiac cells.{\i0}
+Dialogue: 0,0:11:55.44,0:11:58.52,Default,,0,0,0,,{\an8}{\i1}Heart transplant lang{\i0}\N{\i1}ang pwede naming gawin.{\i0}
+Dialogue: 0,0:11:59.81,0:12:02.39,Default,,0,0,0,,{\an8}{\i1}Pero napisa na ang particle na 'yon.{\i0}
+Dialogue: 0,0:12:26.98,0:12:28.73,Default,,0,0,0,,Kung gano'n, si Kento ay…
+Dialogue: 0,0:12:30.23,0:12:33.11,Default,,0,0,0,,May daemonium particle sa ulo niya.
+Dialogue: 0,0:12:33.69,0:12:36.82,Default,,0,0,0,,Mamamatay siya pag napisa na 'yon.
+Dialogue: 0,0:12:40.60,0:12:41.60,Default,,0,0,0,,{\i1}Pero…{\i0}
+Dialogue: 0,0:12:48.27,0:12:50.73,Default,,0,0,0,,Hoy. Gumising ka.
+Dialogue: 0,0:12:51.23,0:12:52.23,Default,,0,0,0,,Anna?
+Dialogue: 0,0:13:01.81,0:13:04.52,Default,,0,0,0,,Parang mundo 'to sa isang alamat.
+Dialogue: 0,0:13:07.10,0:13:08.48,Default,,0,0,0,,Paalis siya.
+Dialogue: 0,0:13:09.23,0:13:11.23,Default,,0,0,0,,Ano'ng gagawin natin ngayon?
+Dialogue: 0,0:13:11.31,0:13:12.48,Default,,0,0,0,,Anna!
+Dialogue: 0,0:13:13.56,0:13:17.31,Default,,0,0,0,,"Una, tutulay tayo sa mga sapot\Npara makatawid sa building."
+Dialogue: 0,0:13:17.98,0:13:20.23,Default,,0,0,0,,"Tapos bababa tayo gamit ang hagdan."
+Dialogue: 0,0:13:21.10,0:13:23.14,Default,,0,0,0,,Oo, magandang ideya 'yon!
+Dialogue: 0,0:13:26.27,0:13:29.56,Default,,0,0,0,,Teka! Na-gets mo ang sinabi niya?
+Dialogue: 0,0:13:29.65,0:13:30.48,Default,,0,0,0,,Anna!
+Dialogue: 0,0:13:31.35,0:13:33.56,Default,,0,0,0,,Oo, gano'n nga siguro.
+Dialogue: 0,0:13:35.31,0:13:37.10,Default,,0,0,0,,Kakaiba ka talaga.
+Dialogue: 0,0:13:48.40,0:13:50.03,Default,,0,0,0,,Sobrang taas natin!
+Dialogue: 0,0:13:50.52,0:13:53.19,Default,,0,0,0,,Pwedeng matanong tungkol sa mama mo?
+Dialogue: 0,0:13:53.69,0:13:56.52,Default,,0,0,0,,- Ano 'yon?\N- Pinatay 'kamo siya ng daemon?
+Dialogue: 0,0:13:56.60,0:13:59.73,Default,,0,0,0,,Oo. Kaya kaaway ko ang daemons!
+Dialogue: 0,0:14:01.73,0:14:05.11,Default,,0,0,0,,Wala na din ang mama ko. Patay na siya.
+Dialogue: 0,0:14:07.40,0:14:08.53,Default,,0,0,0,,Tapos?
+Dialogue: 0,0:14:09.19,0:14:11.94,Default,,0,0,0,,Misyon ko ang buhayin siya.
+Dialogue: 0,0:14:12.81,0:14:13.77,Default,,0,0,0,,Ha?
+Dialogue: 0,0:14:14.73,0:14:17.69,Default,,0,0,0,,Hindi na mabubuhay ang patay na!
+Dialogue: 0,0:14:18.56,0:14:19.77,Default,,0,0,0,,Posible 'yon.
+Dialogue: 0,0:14:20.60,0:14:23.73,Default,,0,0,0,,Kundi, kasinungalingan ang lahat ng 'yon.
+Dialogue: 0,0:14:43.94,0:14:46.57,Default,,0,0,0,,Siya si Mr. Reiji Amamiya.\NAng nag-hire sa inyo.
+Dialogue: 0,0:14:46.65,0:14:48.36,Default,,0,0,0,,Salamat sa pag-sign up n'yo.
+Dialogue: 0,0:14:49.90,0:14:52.94,Default,,0,0,0,,Nagkataon lang na may bakanteng oras kami.
+Dialogue: 0,0:14:54.73,0:14:56.65,Default,,0,0,0,,Ang laki ng reward.
+Dialogue: 0,0:14:57.15,0:14:59.65,Default,,0,0,0,,Nasa ligtas sana ang anak mo.
+Dialogue: 0,0:15:00.65,0:15:04.57,Default,,0,0,0,,Madalas silang mag-team up sa mga trabaho.
+Dialogue: 0,0:15:06.06,0:15:08.06,Default,,0,0,0,,Sumakay na kayo.
+Dialogue: 0,0:15:09.94,0:15:11.40,Default,,0,0,0,,Ikaw ang magda-drive?
+Dialogue: 0,0:15:12.56,0:15:14.60,Default,,0,0,0,,Gusto ko lang tumulong.
+Dialogue: 0,0:15:15.52,0:15:17.85,Default,,0,0,0,,Okay, umaasa kami sa 'yo.
+Dialogue: 0,0:15:48.10,0:15:49.60,Default,,0,0,0,,Ayoko na.
+Dialogue: 0,0:15:53.81,0:15:55.35,Default,,0,0,0,,Magpahinga tayo do'n.
+Dialogue: 0,0:16:10.56,0:16:13.44,Default,,0,0,0,,Wala ka bang magagawa? Ang dumi e.
+Dialogue: 0,0:16:13.98,0:16:15.73,Default,,0,0,0,,Baka kayang 'yan ma-store.
+Dialogue: 0,0:16:15.81,0:16:17.39,Default,,0,0,0,,- Anna.\N- Anna!
+Dialogue: 0,0:16:18.60,0:16:21.18,Default,,0,0,0,,Ayos! Dito pa, please.
+Dialogue: 0,0:16:21.77,0:16:22.81,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:23.40,0:16:24.36,Default,,0,0,0,,Dito din.
+Dialogue: 0,0:16:24.44,0:16:25.44,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:26.15,0:16:27.19,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:27.94,0:16:29.19,Default,,0,0,0,,Alisin mo din 'to!
+Dialogue: 0,0:16:29.27,0:16:31.02,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:42.40,0:16:44.98,Default,,0,0,0,,Teka. Bakit lumulubog tayo?
+Dialogue: 0,0:16:46.56,0:16:48.44,Default,,0,0,0,,Naku! Babagsak na!
+Dialogue: 0,0:17:09.81,0:17:13.94,Default,,0,0,0,,Sana wala pang ginalaw\Nang anak mo sa koleksyon ng Spider O.
+Dialogue: 0,0:17:14.02,0:17:15.56,Default,,0,0,0,,Ano'ng ibig mong sabihin?
+Dialogue: 0,0:17:15.65,0:17:20.36,Default,,0,0,0,,Kapag pinakialaman o winasak\Nang koleksyon ng spider daemon na 'yon,
+Dialogue: 0,0:17:20.44,0:17:22.44,Default,,0,0,0,,{\i1}nagagalit siya nang sobra.{\i0}
+Dialogue: 0,0:17:34.35,0:17:36.27,Default,,0,0,0,,Di ko naman kasalanan, di ba?
+Dialogue: 0,0:17:57.81,0:18:00.48,Default,,0,0,0,,Hindi ko kasalanan!
+Dialogue: 0,0:18:00.98,0:18:01.98,Default,,0,0,0,,Anna!
+Dialogue: 0,0:18:11.48,0:18:12.56,Default,,0,0,0,,Talon!
+Dialogue: 0,0:18:16.56,0:18:18.94,Default,,0,0,0,,- Nagawa natin.\N- Ayoko sa gagamba!
+Dialogue: 0,0:18:19.02,0:18:21.06,Default,,0,0,0,,Pati na ang mukha niya!
+Dialogue: 0,0:18:25.77,0:18:28.60,Default,,0,0,0,,Naku! Mukhang narinig ka niya!
+Dialogue: 0,0:18:41.35,0:18:42.48,Default,,0,0,0,,Tingnan n'yo!
+Dialogue: 0,0:18:43.31,0:18:46.48,Default,,0,0,0,,- Matatamaan mo ba siya, Hiruta?\N- Oo.
+Dialogue: 0,0:19:13.27,0:19:14.27,Default,,0,0,0,,Anna!
+Dialogue: 0,0:19:32.94,0:19:33.94,Default,,0,0,0,,Ayos ka lang ba?
+Dialogue: 0,0:19:37.98,0:19:39.02,Default,,0,0,0,,Naku po!
+Dialogue: 0,0:19:40.48,0:19:41.90,Default,,0,0,0,,Hindi ako makagalaw.
+Dialogue: 0,0:19:41.98,0:19:44.36,Default,,0,0,0,,Anna!
+Dialogue: 0,0:19:44.94,0:19:46.27,Default,,0,0,0,,Anna!
+Dialogue: 0,0:19:59.73,0:20:02.31,Default,,0,0,0,,- Isa pa!\N- Bato!
+Dialogue: 0,0:20:09.02,0:20:11.81,Default,,0,0,0,,Gunting.
+Dialogue: 0,0:20:13.40,0:20:15.48,Default,,0,0,0,,Gunting.
+Dialogue: 0,0:20:15.56,0:20:17.52,Default,,0,0,0,,- May paparating!\N- Anna!
+Dialogue: 0,0:20:17.60,0:20:19.89,Default,,0,0,0,,{\i1}Kento, Momoka! Ayos lang kayo?{\i0}
+Dialogue: 0,0:20:20.60,0:20:21.68,Default,,0,0,0,,Ms. Kaede?
+Dialogue: 0,0:20:22.56,0:20:24.56,Default,,0,0,0,,Lilibangin namin ang Spider O!
+Dialogue: 0,0:20:24.65,0:20:26.03,Default,,0,0,0,,Tapos tumakbo na kayo!
+Dialogue: 0,0:23:02.73,0:23:05.23,Default,,0,0,0,,Tagapagsalin ng Subtitle:\NLei Diane Dimaano

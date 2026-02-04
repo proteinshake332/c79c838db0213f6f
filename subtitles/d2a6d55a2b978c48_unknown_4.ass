@@ -1,0 +1,225 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:15.40,0:00:19.78,Default,,0,0,0,,{\an8}Oh!
+Dialogue: 0,0:01:58.65,0:02:00.11,Default,,0,0,0,,Anna!
+Dialogue: 0,0:02:00.60,0:02:01.68,Default,,0,0,0,,Awak faham, Anna?
+Dialogue: 0,0:02:02.19,0:02:04.52,Default,,0,0,0,,Sesiapa jatuh dari landasan, dia kalah.
+Dialogue: 0,0:02:04.60,0:02:06.56,Default,,0,0,0,,Penuh hantu menakutkan di bawah…
+Dialogue: 0,0:02:07.06,0:02:09.69,Default,,0,0,0,,- Anna.\N- Anna!
+Dialogue: 0,0:02:09.77,0:02:11.56,Default,,0,0,0,,- Comel betul awak.\N- Peliknya.
+Dialogue: 0,0:02:11.65,0:02:14.44,Default,,0,0,0,,Anna tiada relang leher.\NKenapa ia tak lari?
+Dialogue: 0,0:02:16.69,0:02:18.65,Default,,0,0,0,,- Sebab kami kawan baik.\N- Anna!
+Dialogue: 0,0:02:19.73,0:02:24.56,Default,,0,0,0,,Igisu pun tak perlukan relang leher.\NNak saya tanggalkannya, Igisu?
+Dialogue: 0,0:02:24.65,0:02:26.28,Default,,0,0,0,,Eh, tunggu!
+Dialogue: 0,0:02:26.35,0:02:27.52,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:02:29.94,0:02:31.77,Default,,0,0,0,,- Awak menyukainya?\N- Igigi.
+Dialogue: 0,0:02:32.48,0:02:34.48,Default,,0,0,0,,Kalau begitu, tak mengapalah.
+Dialogue: 0,0:02:37.77,0:02:38.77,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:02:39.35,0:02:40.73,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:02:44.90,0:02:46.32,Default,,0,0,0,,Apa benda di atas sana?
+Dialogue: 0,0:02:49.27,0:02:50.27,Default,,0,0,0,,Asap?
+Dialogue: 0,0:03:11.40,0:03:13.07,Default,,0,0,0,,Kamu okey, Momoka?
+Dialogue: 0,0:03:15.85,0:03:17.06,Default,,0,0,0,,Kaki saya…
+Dialogue: 0,0:03:24.48,0:03:25.44,Default,,0,0,0,,Bertenang.
+Dialogue: 0,0:03:27.85,0:03:28.93,Default,,0,0,0,,Kalian okey?
+Dialogue: 0,0:03:29.69,0:03:31.48,Default,,0,0,0,,Tak, tolong kami!
+Dialogue: 0,0:03:37.94,0:03:38.90,Default,,0,0,0,,Siapa itu?
+Dialogue: 0,0:03:40.35,0:03:41.18,Default,,0,0,0,,Daemon!
+Dialogue: 0,0:03:42.02,0:03:44.94,Default,,0,0,0,,Kami perlu bantuan.\NKaki anak saya tersepit!
+Dialogue: 0,0:03:48.65,0:03:49.90,Default,,0,0,0,,Bagaimana boleh terhempas?
+Dialogue: 0,0:03:51.60,0:03:53.93,Default,,0,0,0,,Ada sekumpulan daemon jenis belon tadi.
+Dialogue: 0,0:03:54.44,0:03:57.69,Default,,0,0,0,,Juruterbang tak sempat mengelak\Nlalu melanggarnya.
+Dialogue: 0,0:04:02.52,0:04:04.48,Default,,0,0,0,,Kento, boleh kamu alihkan ini?
+Dialogue: 0,0:04:04.56,0:04:05.89,Default,,0,0,0,,Saya tak tahu.
+Dialogue: 0,0:04:05.98,0:04:07.19,Default,,0,0,0,,Anna, tolong cuba.
+Dialogue: 0,0:04:07.27,0:04:08.10,Default,,0,0,0,,Anna!
+Dialogue: 0,0:04:10.98,0:04:11.98,Default,,0,0,0,,Dia berjaya!
+Dialogue: 0,0:04:30.40,0:04:31.82,Default,,0,0,0,,Oh!
+Dialogue: 0,0:04:41.02,0:04:42.90,Default,,0,0,0,,Oh!
+Dialogue: 0,0:04:46.60,0:04:48.06,Default,,0,0,0,,Oh!
+Dialogue: 0,0:04:57.90,0:05:00.19,Default,,0,0,0,,Oh!
+Dialogue: 0,0:05:03.15,0:05:05.61,Default,,0,0,0,,Oh!
+Dialogue: 0,0:05:11.85,0:05:14.56,Default,,0,0,0,,Hebatnya! Macam filem Godzilla.
+Dialogue: 0,0:05:15.65,0:05:18.90,Default,,0,0,0,,Oh!
+Dialogue: 0,0:05:23.15,0:05:26.03,Default,,0,0,0,,Itu daemon labah-labah mutan.
+Dialogue: 0,0:05:27.10,0:05:28.27,Default,,0,0,0,,Saya pernah dengar.
+Dialogue: 0,0:05:28.77,0:05:31.77,Default,,0,0,0,,Ia dikenali sebagai Lelabah O.
+Dialogue: 0,0:05:32.56,0:05:35.06,Default,,0,0,0,,Oh!
+Dialogue: 0,0:05:43.81,0:05:45.10,Default,,0,0,0,,Oh.
+Dialogue: 0,0:05:55.60,0:06:00.18,Default,,0,0,0,,Oh!
+Dialogue: 0,0:06:08.19,0:06:10.57,Default,,0,0,0,,Oh.
+Dialogue: 0,0:06:11.48,0:06:12.48,Default,,0,0,0,,Ayah!
+Dialogue: 0,0:06:12.56,0:06:14.31,Default,,0,0,0,,- Igisu!\N- Ayah!
+Dialogue: 0,0:06:15.23,0:06:16.23,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:06:25.06,0:06:26.52,Default,,0,0,0,,- Ayah!\N- Jangan risau.
+Dialogue: 0,0:06:26.60,0:06:28.14,Default,,0,0,0,,Igisu dah selamatkan dia.
+Dialogue: 0,0:06:31.60,0:06:34.39,Default,,0,0,0,,Oh!
+Dialogue: 0,0:06:50.23,0:06:51.23,Default,,0,0,0,,Momoka.
+Dialogue: 0,0:07:23.48,0:07:26.02,Default,,0,0,0,,Rasalah ini. Ia sangat sedap.
+Dialogue: 0,0:07:26.10,0:07:28.60,Default,,0,0,0,,Saya beli waktu kami di pekan tempoh hari.
+Dialogue: 0,0:07:29.10,0:07:31.39,Default,,0,0,0,,Saya Tachibana Kento. Siapa nama awak?
+Dialogue: 0,0:07:31.98,0:07:35.15,Default,,0,0,0,,Amamiya Momoka. Saya tak nak snek awak.
+Dialogue: 0,0:07:35.69,0:07:38.61,Default,,0,0,0,,Jauhkan daemon itu daripada saya!\NIa menjijikkan!
+Dialogue: 0,0:07:39.81,0:07:41.77,Default,,0,0,0,,Kenapa awak kata begitu?
+Dialogue: 0,0:07:42.52,0:07:45.15,Default,,0,0,0,,Saya benci daemon! Daemon musuh saya.
+Dialogue: 0,0:07:46.23,0:07:48.11,Default,,0,0,0,,Kalau itu yang awak rasa…
+Dialogue: 0,0:07:48.69,0:07:53.69,Default,,0,0,0,,Apa-apa pun, besar sungguh saiznya.\NTak sangka ada daemon sebegini.
+Dialogue: 0,0:07:54.23,0:07:58.02,Default,,0,0,0,,Ayah saya kata Lelabah O sangat unik.
+Dialogue: 0,0:07:58.10,0:08:01.77,Default,,0,0,0,,Dia kata ia jadi sebesar ini\Ndengan memakan daemon lain.
+Dialogue: 0,0:08:02.27,0:08:06.23,Default,,0,0,0,,Daemon labah-labah\Nsuka simpan benda yang diminatinya.
+Dialogue: 0,0:08:06.98,0:08:09.48,Default,,0,0,0,,Selepas Lelabah O memusnahkan Nagoya,
+Dialogue: 0,0:08:09.56,0:08:14.48,Default,,0,0,0,,ia mencantumkan Istana Nagoya\Ndengan badannya kerana ia menyukainya.
+Dialogue: 0,0:08:24.19,0:08:25.44,Default,,0,0,0,,Pekan ini sungguh sibuk.
+Dialogue: 0,0:08:27.73,0:08:32.19,Default,,0,0,0,,{\an8}Saya dengar penduduk Nagoya\Npindah ke sini setelah menyelamatkan diri.
+Dialogue: 0,0:08:41.31,0:08:44.56,Default,,0,0,0,,{\an8}PERSATUAN PENGGUNA DAEMON\NCAWANGAN SHIN-NAGOYA
+Dialogue: 0,0:08:44.65,0:08:48.69,Default,,0,0,0,,{\an8}Anaknya dan kawan saya\Ndiculik oleh Lelabah O.
+Dialogue: 0,0:08:49.60,0:08:50.73,Default,,0,0,0,,Lelabah O?
+Dialogue: 0,0:08:50.81,0:08:54.06,Default,,0,0,0,,Kami nak merekrut ahli\Nuntuk misi menyelamat.
+Dialogue: 0,0:08:54.15,0:08:56.86,Default,,0,0,0,,Tolonglah.\NSaya sanggup bayar banyak mana pun.
+Dialogue: 0,0:09:04.31,0:09:07.56,Default,,0,0,0,,Awak takkan ada tenaga\Nkalau awak tak makan.
+Dialogue: 0,0:09:15.56,0:09:18.60,Default,,0,0,0,,MISI - SELAMATKAN 2 ORANG\NGANJARAN: 10,000,000 YEN SEORANG
+Dialogue: 0,0:09:18.69,0:09:20.23,Default,,0,0,0,,Besar ganjarannya.
+Dialogue: 0,0:09:20.31,0:09:23.19,Default,,0,0,0,,Maaf sebab menyibuk,\Ntapi apa pekerjaan awak?
+Dialogue: 0,0:09:23.27,0:09:24.52,Default,,0,0,0,,Saya doktor.
+Dialogue: 0,0:09:25.19,0:09:28.02,Default,,0,0,0,,Kami dalam perjalanan pulang\Ndari Bandar Toyota
+Dialogue: 0,0:09:28.10,0:09:29.93,Default,,0,0,0,,sesudah menjalankan pembedahan.
+Dialogue: 0,0:09:30.44,0:09:32.90,Default,,0,0,0,,Saya tak sangka ini akan berlaku.
+Dialogue: 0,0:09:37.69,0:09:41.11,Default,,0,0,0,,Oh!
+Dialogue: 0,0:09:50.85,0:09:52.27,Default,,0,0,0,,Oh.
+Dialogue: 0,0:10:12.40,0:10:14.57,Default,,0,0,0,,Besarnya sarang labah-labah.
+Dialogue: 0,0:10:14.65,0:10:16.90,Default,,0,0,0,,Ia mempamerkan koleksinya.
+Dialogue: 0,0:10:19.10,0:10:21.10,Default,,0,0,0,,- Jangan dekat dengan saya!\N- Anna!
+Dialogue: 0,0:10:21.69,0:10:22.52,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:23.10,0:10:25.48,Default,,0,0,0,,Kenapa benda itu tiada relang leher?
+Dialogue: 0,0:10:25.56,0:10:26.69,Default,,0,0,0,,Bahayalah.
+Dialogue: 0,0:10:26.77,0:10:29.35,Default,,0,0,0,,Jangan risau. Anna berkelakuan baik.
+Dialogue: 0,0:10:30.10,0:10:31.89,Default,,0,0,0,,Saya benci daemon!
+Dialogue: 0,0:10:31.98,0:10:34.23,Default,,0,0,0,,Saya akan hapuskan semuanya\Nsuatu hari nanti!
+Dialogue: 0,0:10:35.73,0:10:37.86,Default,,0,0,0,,Kenapa awak cakap begitu?
+Dialogue: 0,0:10:37.94,0:10:40.77,Default,,0,0,0,,Sebab daemon
+Dialogue: 0,0:10:40.85,0:10:42.27,Default,,0,0,0,,{\an8}bunuh mak saya!
+Dialogue: 0,0:10:42.85,0:10:43.68,Default,,0,0,0,,Apa?
+Dialogue: 0,0:10:59.02,0:11:00.44,Default,,0,0,0,,Tak boleh tidur?
+Dialogue: 0,0:11:01.15,0:11:01.98,Default,,0,0,0,,Ya.
+Dialogue: 0,0:11:02.85,0:11:05.98,Default,,0,0,0,,Saya terima mesej\Ndaripada Persatuan Pengguna Daemon.
+Dialogue: 0,0:11:06.48,0:11:10.15,Default,,0,0,0,,Beberapa orang buat permohonan\Nselepas melihat permintaan awak.
+Dialogue: 0,0:11:11.81,0:11:14.69,Default,,0,0,0,,Terima kasih atas segalanya.
+Dialogue: 0,0:11:15.73,0:11:18.81,Default,,0,0,0,,Tiada masalah.\NLagipun, saya perlu selamatkan Kento.
+Dialogue: 0,0:11:19.56,0:11:21.64,Default,,0,0,0,,Saya punca dia berdepan semua ini.
+Dialogue: 0,0:11:22.81,0:11:25.27,Default,,0,0,0,,Kesan pigmen di muka budak itu…
+Dialogue: 0,0:11:25.77,0:11:28.56,Default,,0,0,0,,Itu pencemaran akibat zarah daemonium.
+Dialogue: 0,0:11:29.69,0:11:30.52,Default,,0,0,0,,Apa?
+Dialogue: 0,0:11:31.02,0:11:32.15,Default,,0,0,0,,Saya tahu.
+Dialogue: 0,0:11:32.90,0:11:35.69,Default,,0,0,0,,Isteri saya dulu pun\Nmempunyai kesan yang sama.
+Dialogue: 0,0:11:38.27,0:11:41.27,Default,,0,0,0,,{\i1}Zarah daemonium merebak ke serata dunia,{\i0}
+Dialogue: 0,0:11:41.77,0:11:45.52,Default,,0,0,0,,{\i1}dan dalam kes tertentu,{\i0}\N{\i1}ia tertanam secara kekal di dalam badan.{\i0}
+Dialogue: 0,0:11:46.02,0:11:50.48,Default,,0,0,0,,{\an8}{\i1}Apabila itu berlaku, tisu sekitar{\i0}\N{\i1}jadi tercemar dan mengalami penyahwarnaan.{\i0}
+Dialogue: 0,0:11:51.52,0:11:54.94,Default,,0,0,0,,{\i1}Dalam kes isteri saya,{\i0}\N{\i1}zarah itu melekat pada sel kardium.{\i0}
+Dialogue: 0,0:11:55.44,0:11:58.52,Default,,0,0,0,,{\an8}{\i1}Kami cuma boleh lakukan{\i0}\N{\i1}pemindahan jantung.{\i0}
+Dialogue: 0,0:11:59.90,0:12:02.40,Default,,0,0,0,,{\an8}{\i1}Namun, zarah itu mula menetas.{\i0}
+Dialogue: 0,0:12:26.98,0:12:28.56,Default,,0,0,0,,Jadi, Kento juga akan…
+Dialogue: 0,0:12:30.19,0:12:33.11,Default,,0,0,0,,Ada zarah daemonium di dalam kepalanya.
+Dialogue: 0,0:12:33.69,0:12:36.94,Default,,0,0,0,,Dia takkan dapat diselamatkan\Napabila zarah itu menetas.
+Dialogue: 0,0:12:40.60,0:12:41.64,Default,,0,0,0,,{\i1}Tapi…{\i0}
+Dialogue: 0,0:12:48.27,0:12:50.73,Default,,0,0,0,,Hei, bangunlah.
+Dialogue: 0,0:12:51.23,0:12:52.27,Default,,0,0,0,,Anna?
+Dialogue: 0,0:13:01.81,0:13:04.52,Default,,0,0,0,,Macam dunia mitologi.
+Dialogue: 0,0:13:07.10,0:13:08.48,Default,,0,0,0,,Ia dah beredar.
+Dialogue: 0,0:13:09.23,0:13:11.23,Default,,0,0,0,,Apa kita nak buat sekarang?
+Dialogue: 0,0:13:11.31,0:13:12.48,Default,,0,0,0,,Anna!
+Dialogue: 0,0:13:13.52,0:13:17.48,Default,,0,0,0,,"Mula-mula, kita guna sarang lelabah\Nuntuk pergi ke pencakar langit.
+Dialogue: 0,0:13:17.98,0:13:20.23,Default,,0,0,0,,Selepas itu, kita turun tangga."
+Dialogue: 0,0:13:21.10,0:13:23.14,Default,,0,0,0,,Ya, idea yang bagus!
+Dialogue: 0,0:13:26.27,0:13:29.56,Default,,0,0,0,,Sekejap. Awak faham katanya?
+Dialogue: 0,0:13:29.65,0:13:30.48,Default,,0,0,0,,Anna!
+Dialogue: 0,0:13:31.27,0:13:33.56,Default,,0,0,0,,Kalau difikirkan balik, rasanya ya.
+Dialogue: 0,0:13:35.31,0:13:37.10,Default,,0,0,0,,Awak memang pelik.
+Dialogue: 0,0:13:48.44,0:13:49.82,Default,,0,0,0,,Tingginya!
+Dialogue: 0,0:13:50.52,0:13:53.19,Default,,0,0,0,,Hei, boleh saya tanya tentang mak awak?
+Dialogue: 0,0:13:53.69,0:13:54.69,Default,,0,0,0,,Nak tanya apa?
+Dialogue: 0,0:13:54.77,0:13:56.52,Default,,0,0,0,,Dia dibunuh oleh daemon?
+Dialogue: 0,0:13:56.60,0:13:59.73,Default,,0,0,0,,Ya. Itu sebabnya daemon musuh saya!
+Dialogue: 0,0:14:01.73,0:14:05.11,Default,,0,0,0,,Mak saya pun dah tiada.\NDia dah meninggal dunia.
+Dialogue: 0,0:14:07.27,0:14:08.10,Default,,0,0,0,,Jadi?
+Dialogue: 0,0:14:09.19,0:14:11.94,Default,,0,0,0,,Saya mengembara untuk kembalikan dia.
+Dialogue: 0,0:14:12.81,0:14:13.77,Default,,0,0,0,,Apa?
+Dialogue: 0,0:14:14.73,0:14:17.73,Default,,0,0,0,,Orang yang dah mati tak boleh hidup balik!
+Dialogue: 0,0:14:18.56,0:14:19.77,Default,,0,0,0,,Boleh.
+Dialogue: 0,0:14:20.60,0:14:23.31,Default,,0,0,0,,Jika tidak, semuanya satu penipuan.
+Dialogue: 0,0:14:43.94,0:14:46.57,Default,,0,0,0,,Ini En. Amamiya Reiji.\NDia yang upah kalian.
+Dialogue: 0,0:14:46.65,0:14:48.40,Default,,0,0,0,,Terima kasih kerana tawarkan diri.
+Dialogue: 0,0:14:49.90,0:14:52.94,Default,,0,0,0,,Ya. Kami ada masa lapang.
+Dialogue: 0,0:14:54.73,0:14:56.65,Default,,0,0,0,,Ganjarannya agak menarik.
+Dialogue: 0,0:14:57.15,0:14:59.65,Default,,0,0,0,,Saya harap anak awak selamat.
+Dialogue: 0,0:15:00.65,0:15:04.65,Default,,0,0,0,,Mereka selalu bekerjasama\Nmenyelesaikan tugas di sekitar pekan ini.
+Dialogue: 0,0:15:06.06,0:15:08.06,Default,,0,0,0,,Baiklah, mari naik kereta kami.
+Dialogue: 0,0:15:09.94,0:15:11.40,Default,,0,0,0,,Awak yang akan pandu?
+Dialogue: 0,0:15:12.56,0:15:14.60,Default,,0,0,0,,Biar saya tolong.
+Dialogue: 0,0:15:15.52,0:15:17.85,Default,,0,0,0,,Baiklah, kami harapkan awak.
+Dialogue: 0,0:15:48.10,0:15:49.60,Default,,0,0,0,,Saya tak mampu teruskan.
+Dialogue: 0,0:15:53.81,0:15:55.35,Default,,0,0,0,,Mari kita berehat di sana.
+Dialogue: 0,0:16:10.56,0:16:13.44,Default,,0,0,0,,Awak tak boleh buat sesuatu? Melekitlah.
+Dialogue: 0,0:16:13.98,0:16:15.73,Default,,0,0,0,,Mungkin ia boleh disimpan.
+Dialogue: 0,0:16:15.81,0:16:17.39,Default,,0,0,0,,- Anna.\N- Anna!
+Dialogue: 0,0:16:18.60,0:16:21.31,Default,,0,0,0,,Bagus! Tolong hilangkan itu juga.
+Dialogue: 0,0:16:21.40,0:16:22.23,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:23.40,0:16:24.36,Default,,0,0,0,,Ini pun.
+Dialogue: 0,0:16:24.44,0:16:25.44,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:26.15,0:16:27.19,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:27.90,0:16:29.19,Default,,0,0,0,,Hilangkan lagi!
+Dialogue: 0,0:16:29.27,0:16:31.02,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:42.40,0:16:44.98,Default,,0,0,0,,Kejap. Kita tenggelam?
+Dialogue: 0,0:16:46.56,0:16:48.44,Default,,0,0,0,,Alamak! Dah nak jatuh!
+Dialogue: 0,0:17:03.02,0:17:04.31,Default,,0,0,0,,Oh!
+Dialogue: 0,0:17:09.81,0:17:13.52,Default,,0,0,0,,Saya harap anak awak tak usik\Nkoleksi Lelabah O.
+Dialogue: 0,0:17:14.02,0:17:15.56,Default,,0,0,0,,Apa maksud awak?
+Dialogue: 0,0:17:15.65,0:17:20.36,Default,,0,0,0,,Apabila koleksi daemon labah-labah\Ndicuri atau dirosakkan,
+Dialogue: 0,0:17:20.44,0:17:21.98,Default,,0,0,0,,{\i1}ia akan jadi sangat marah.{\i0}
+Dialogue: 0,0:17:22.69,0:17:26.11,Default,,0,0,0,,Oh!
+Dialogue: 0,0:17:34.35,0:17:36.27,Default,,0,0,0,,Saya tak salah, bukan?
+Dialogue: 0,0:17:44.23,0:17:45.52,Default,,0,0,0,,Oh.
+Dialogue: 0,0:17:51.06,0:17:53.10,Default,,0,0,0,,Oh!
+Dialogue: 0,0:17:57.31,0:18:00.89,Default,,0,0,0,,Bukan salah saya!
+Dialogue: 0,0:18:00.98,0:18:01.98,Default,,0,0,0,,Anna!
+Dialogue: 0,0:18:02.77,0:18:04.73,Default,,0,0,0,,Oh!
+Dialogue: 0,0:18:11.48,0:18:12.56,Default,,0,0,0,,Lompat!
+Dialogue: 0,0:18:16.69,0:18:19.07,Default,,0,0,0,,- Kita selamat.\N- Saya benci labah-labah!
+Dialogue: 0,0:18:19.15,0:18:21.07,Default,,0,0,0,,Kenapa mukanya hodoh sangat?
+Dialogue: 0,0:18:21.15,0:18:23.90,Default,,0,0,0,,Oh!
+Dialogue: 0,0:18:25.77,0:18:28.77,Default,,0,0,0,,Alamak! Ia boleh dengar apa awak cakap!
+Dialogue: 0,0:18:29.69,0:18:31.07,Default,,0,0,0,,Oh!
+Dialogue: 0,0:18:41.35,0:18:42.48,Default,,0,0,0,,Tengok.
+Dialogue: 0,0:18:43.31,0:18:44.81,Default,,0,0,0,,Hiruta, boleh sampai tak?
+Dialogue: 0,0:18:45.44,0:18:46.48,Default,,0,0,0,,Boleh.
+Dialogue: 0,0:18:53.06,0:18:58.14,Default,,0,0,0,,Oh!
+Dialogue: 0,0:19:13.27,0:19:14.27,Default,,0,0,0,,Anna!
+Dialogue: 0,0:19:17.56,0:19:20.77,Default,,0,0,0,,Oh.
+Dialogue: 0,0:19:30.56,0:19:32.06,Default,,0,0,0,,Oh!
+Dialogue: 0,0:19:33.15,0:19:34.15,Default,,0,0,0,,Awak tak apa-apa?
+Dialogue: 0,0:19:37.98,0:19:39.02,Default,,0,0,0,,Apa itu?
+Dialogue: 0,0:19:40.40,0:19:41.90,Default,,0,0,0,,Saya tak boleh bergerak.
+Dialogue: 0,0:19:41.98,0:19:44.36,Default,,0,0,0,,- Oh.\N- Anna!
+Dialogue: 0,0:19:44.94,0:19:45.94,Default,,0,0,0,,- Oh!\N- Anna!
+Dialogue: 0,0:19:56.73,0:19:57.65,Default,,0,0,0,,Oh?
+Dialogue: 0,0:19:58.81,0:19:59.64,Default,,0,0,0,,Oh.
+Dialogue: 0,0:19:59.73,0:20:02.31,Default,,0,0,0,,- Sekali lagi. Tembak!\N- Batu!
+Dialogue: 0,0:20:09.02,0:20:11.81,Default,,0,0,0,,Gunting.
+Dialogue: 0,0:20:13.40,0:20:15.48,Default,,0,0,0,,Gunting.
+Dialogue: 0,0:20:15.56,0:20:17.52,Default,,0,0,0,,- Ada benda datang!\N- Anna!
+Dialogue: 0,0:20:17.60,0:20:19.93,Default,,0,0,0,,{\i1}Kento, Momoka! Kamu berdua tak apa-apa?{\i0}
+Dialogue: 0,0:20:20.60,0:20:21.68,Default,,0,0,0,,Cik Kaede!
+Dialogue: 0,0:20:22.56,0:20:24.56,Default,,0,0,0,,{\i1}Kami akan alih perhatian Lelabah O.{\i0}
+Dialogue: 0,0:20:24.65,0:20:26.03,Default,,0,0,0,,Kamu berdua lari!
+Dialogue: 0,0:20:28.77,0:20:32.56,Default,,0,0,0,,Oh!
+Dialogue: 0,0:23:03.81,0:23:06.23,Default,,0,0,0,,Terjemahan sari kata oleh Syahmi Sapperi
